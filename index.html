@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Arjun Chauhan Website</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    color:white;
+    text-align:center;
+}
+
+/* DP Style */
+.dp {
+    margin-top:50px;
+}
+
+.dp img {
+    width:150px;
+    border-radius:50%;
+    border:4px solid white;
+    transition:0.3s;
+}
+
+.dp img:hover {
+    transform:scale(1.1);
+}
+
+/* Box */
+.box {
+    margin:20px;
+    padding:20px;
+    background:rgba(0,0,0,0.5);
+    border-radius:15px;
+}
+
+/* Button */
+button {
+    padding:10px 20px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#ff9800;
+    color:white;
+    cursor:pointer;
+}
+
+/* Input */
+input {
+    padding:10px;
+    width:80%;
+    border-radius:10px;
+    border:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="dp">
+    
+<img src="file_00000000eb20820eba7d8dea95d9db35.png" width="150" style="border-radius:50%; margin-bottom:20px;">    <img src="https://via.placeholder.com/150" alt="My Photo">
+</div>
+
+<h1>🙏 मैं अर्जुन चौहान हूँ</h1>
+
+<div class="box">
+    <h3>👉 Instagram पर जाएं</h3>
+    <a href="https://instagram.com" target="_blank">
+        <button>Instagram Open</button>
+    </a>
+</div>
+
+<div class="box">
+    <h3>🎬 Video Downloader</h3>
+    <input type="text" placeholder="Video URL डालें">
+    <br>
+    <button onclick="alert('Download feature demo hai')">Download</button>
+</div>
+
+<div class="box">
+    <h3>🖼️ Image Resize</h3>
+    <input type="file">
+    <br>
+    <button onclick="alert('Resize demo')">Resize</button>
+</div>
+
+<div class="box">
+    <h3>📥 Facebook Reel Downloader</h3>
+    <input type="text" placeholder="Facebook Reel URL डालें">
+    <br>
+    <button onclick="alert('Reel download demo')">Download Reel</button>
+</div>
+
+</body>
+</html>
+.btn:hover {
+  transform: scale(1.1);
+}
+<a href="https://wa.me/917999183365">WhatsApp</a>
+<a href="https://instagram.com/username">Instagram</a>
+<div id="popup" style="
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background: rgba(0,0,0,0.7);
+display: flex;
+justify-content: center;
+align-items: center;
+z-index: 999;
+">
+
+<div style="
+background: white;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+width: 80%;
+max-width: 300px;
+">
+
+<h2>🙏 स्वागत है</h2>
+<p>अर्जुन चौहान की वेबसाइट में 😎</p>
+
+<button onclick="closePopup()" style="
+padding: 10px 20px;
+background: orange;
+border: none;
+border-radius: 5px;
+color: white;
+">OK</button>
+
+</div>
+</div>
+
+<script>
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
